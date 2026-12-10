@@ -4,3 +4,15 @@
 .idea/
 .vscode/
 .DBeaverData/
+
+# Файлы с конфиденциальными данными
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+credentials/
+secrets/
